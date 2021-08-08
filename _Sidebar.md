@@ -1,29 +1,29 @@
 ## Table of contents
 
-- [Home](Home.md)
+- [Home](Home)
 
 ### Namespaces
 
-- [ArtifactTypes](ArtifactTypes.md)
-- [DependencyScopes](DependencyScopes.md)
+- [ArtifactTypes](ArtifactTypes)
+- [DependencyScopes](DependencyScopes)
 
 ### Enumerations
 
-- [Phase](Phase.md)
+- [Phase](Phase)
 
 ### Interfaces
 
-- [BuildConfig](BuildConfig.md)
-- [CommandLineOptions](CommandLineOptions.md)
-- [LinkOptions](LinkOptions.md)
-- [Options](Options.md)
-- [PackageConfig](PackageConfig.md)
-- [PackageInfo](PackageInfo.md)
-- [PackageManager](PackageManager.md)
-- [PhaseParams](PhaseParams.md)
-- [Plugin](Plugin.md)
-- [PluginConfig](PluginConfig.md)
-- [PluginContext](PluginContext.md)
-- [PluginDescriptor](PluginDescriptor.md)
-- [Project](Project.md)
-- [TargetConfig](TargetConfig.md)
+- [BuildConfig](BuildConfig)
+- [CommandLineOptions](CommandLineOptions)
+- [LinkOptions](LinkOptions)
+- [Options](Options)
+- [PackageConfig](PackageConfig)
+- [PackageInfo](PackageInfo)
+- [PackageManager](PackageManager)
+- [PhaseParams](PhaseParams)
+- [Plugin](Plugin)
+- [PluginConfig](PluginConfig)
+- [PluginContext](PluginContext)
+- [PluginDescriptor](PluginDescriptor)
+- [Project](Project)
+- [TargetConfig](TargetConfig)
